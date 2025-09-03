@@ -1,0 +1,17 @@
+# Salesforce
+.sfdx/
+.sf/
+.vscode/
+*.log
+*.local
+
+# Node
+node_modules/
+package-lock.json
+
+# Tests and coverage
+coverage/
+.nyc_output/
+
+# Lint cache
+.eslintcache
